@@ -9,3 +9,4 @@ database.db är min databas
 app.rb är min kod
 gemfile är där jag skriver vilka gems jag kommer använda
 module.rb är där jag skriver de moduler jag använder i koden. 
+![](https://github.com/itggot-William-Eriksson/webbserver-slutprojekt/blob/master/public/misc/Authentication%20Sequence.png)
