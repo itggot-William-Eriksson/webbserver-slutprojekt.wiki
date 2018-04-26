@@ -12,3 +12,6 @@ Nästa gång ska jag göra gruppfunktionen och om jag hinner börja på inbjudni
 
 ### 2018-04-19
 Har gjort så man kan skriva meddelanden i grupper. Fick lite problem då jag inte visste hur strängar fungerade helt och hållet i ruby. Nästa gång ska jag göra så man kan skicka inbjudningar till andra användare
+
+### 2018-04-26
+Jag skrev om nästan all kod för grupper för att få det att se renare ut. Gjorde några nya moduler. Har gjort sidan säkrad mot cross site scripting. Påbörjade inbjudningar genom att skapa en lista på alla användare som man kan söka i med hjälp av javascript. Nästa gång så ska jag göra klart inbjudningar och göra så att sidan ser snyggare ut.
