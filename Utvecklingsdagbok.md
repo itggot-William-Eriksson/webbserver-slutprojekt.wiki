@@ -14,3 +14,6 @@ Jag skrev om nästan all kod för grupper för att få det att se renare ut. Gjo
 
 ### 2018-05-03
 Jag har gjort klart kode för inbjudningar och fixat mina moduler så är lättare att läsa. Har även lagt till andra mindre funktioner som tar bort svordomar och lite annat. Det har överlag gått felfritt om man bortser från några mindre problem.
+
+### 2018-05-03
+Har lagt till några extrafunktioner och gjort klart ljudinspelningen
